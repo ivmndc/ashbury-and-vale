@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Ashbury &amp; Vale</title>
+  <meta name="description" content="Investor inquiries for Ashbury &amp; Vale, multifamily investment partners in Columbus, OH.">
+  <meta property="og:title" content="Contact | Ashbury &amp; Vale">
+  <meta property="og:description" content="Investor inquiries for Ashbury &amp; Vale, multifamily investment partners in Columbus, OH.">
+  <meta property="og:type" content="website">
+  <!-- Once the site is online, put the full address in front: https://.../assets/og-image.jpg -->
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ashbury &amp; Vale. Better buildings. Steadier returns.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#14213D">
+  <link rel="icon" href="assets/ashbury-icon.ico" sizes="48x48">
+  <link rel="icon" href="assets/ashbury-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/ashbury-icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Inter:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="stylesheet.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="Ashbury &amp; Vale, home"><img src="assets/logo-mark-light.svg" alt="" width="140" height="140">Ashbury &amp; Vale</a>
+      <nav id="nav" popover aria-label="Main">
+        <a href="approach.html">Approach</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="nav-login" href="https://www.appfolio.com/" data-portal>Investor login</a>
+      </nav>
+      <a class="btn btn-ghost login" href="https://www.appfolio.com/" data-portal>Investor login</a>
+      <button class="btn btn-ghost menu-btn" type="button" popovertarget="nav">Menu</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <div class="page-intro">
+        <h1>Schedule a call</h1>
+        <p>Use the form for investor inquiries. One of the partners will read it and call you back.</p>
+      </div>
+      <div class="contact">
+        <div>
+          <h2>What happens next</h2>
+          <ol class="next">
+            <li>A partner reads your message.</li>
+            <li>We call you at the number you give us.</li>
+            <li>You ask your questions, and decide in your own time.</li>
+          </ol>
+          <address><strong>Our office</strong><br>400 N High St, Suite 900<br>Columbus, OH</address>
+          <p>Already invest with us? <a href="https://www.appfolio.com/" data-portal>Investor login</a></p>
+        </div>
+        <form class="inquiry" id="inquiry">
+          <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="field half"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field half"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+          <fieldset>
+            <legend>I’m investing as</legend>
+            <div class="choices">
+              <label><input type="radio" name="type" value="individual" checked>An individual</label>
+              <label><input type="radio" name="type" value="family-office">A family office</label>
+              <label><input type="radio" name="type" value="other">Something else</label>
+            </div>
+          </fieldset>
+          <div class="field"><label for="message">What would you like to know? (optional)</label><textarea id="message" name="message" rows="4"></textarea></div>
+          <div><button class="btn btn-fill" type="submit">Request a call</button></div>
+        </form>
+        <div class="sent" id="sent" tabindex="-1" hidden>
+          <h2>Thank you, <span id="sent-name"></span></h2>
+          <p>On the live site, your inquiry would now be with the partners. This is a concept project, so nothing was sent or saved.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="cols">
+        <a class="logo" href="index.html"><img src="assets/logo-mark.svg" alt="" width="140" height="140">Ashbury &amp; Vale</a>
+        <address>400 N High St, Suite 900, Columbus, OH</address>
+        <ul>
+          <li><a href="approach.html">Approach</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://www.appfolio.com/" data-portal>Investor login</a></li>
+        </ul>
+      </div>
+      <div class="legal">
+        <p>This website is for informational purposes only and is not an offer to sell or a solicitation of an offer to buy any securities.</p>
+        <p class="soft">Concept project. Ashbury &amp; Vale is a fictional business, property details are samples, and the buildings pictured are not its properties.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="demo" aria-labelledby="demo-title">
+    <h2 id="demo-title">The investor portal opens here</h2>
+    <p>On the live site this button goes to the AppFolio sign-in page. Ashbury &amp; Vale is a concept project, so there is no account to sign in to.</p>
+    <form method="dialog"><button class="btn btn-fill">Close</button></form>
+  </dialog>
+</body>
+</html>
